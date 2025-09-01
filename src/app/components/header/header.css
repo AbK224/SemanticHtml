@@ -1,0 +1,8 @@
+.header{
+    padding: 5px;
+    height: 100%;
+    width: 100%;
+    background-color: #cfe8ff;
+    border: 2px solid black;
+    text-align: center;
+}

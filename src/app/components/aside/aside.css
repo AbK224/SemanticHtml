@@ -1,0 +1,9 @@
+.aside{
+    width: 150px;
+    height: 400px;
+    border: 2px solid black;
+    margin-top: 10px;
+    background-color: #efffb5;
+    text-align: center;
+    align-content: center;
+}

@@ -1,0 +1,9 @@
+.section{
+    width:200px ;
+    height: 200px;
+    border: 2px solid black;
+    margin-top: 10px;
+    background-color: #efffb5;
+    text-align: center;
+    align-content: center;
+}

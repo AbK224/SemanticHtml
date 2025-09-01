@@ -1,0 +1,7 @@
+.section-article{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(241, 86, 3);
+    width: 75%;
+    height: 75%;
+}
